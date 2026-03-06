@@ -15,7 +15,7 @@
     "build": "snowpack build"
   },
   "dependencies": {
-    "svelte": "^3.42.4",
+    "svelte": "^5.53.5",
     "svelte-loader": "^3.1.2",
     "svelte-preprocess": "^4.7.3",
     "interactjs": "^1.10.11",
@@ -27,8 +27,8 @@
     "@tensorflow-models/face-landmarks-detection": "^0.0.3",
     "@tensorflow-models/pose-detection": "^1.0.0",
     "svelte-hmr": "^0.14.3",
-    "parcel": "^1.12.4",
-    "jszip": "^3.6.0",
+    "parcel": "^2.16.4",
+    "jszip": "^3.8.0",
     "@jaames/iro": "^5.5.2",
     "localforage": "^1.9.0",
     "three": "^0.133.0",
